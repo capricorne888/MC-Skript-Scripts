@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.spigotmc.org/resources/skript.4777/"><img src="https://img.shields.io/badge/Skript-2.16.2-green.svg" alt="Skript Version"></a>
+  <a href="https://www.spigotmc.org/resources/skript.114544/"><img src="https://img.shields.io/badge/Skript-2.16.2-green.svg" alt="Skript Version"></a>
   <a href="https://papermc.io/"><img src="https://img.shields.io/badge/Paper-26.2-blue.svg" alt="Paper Version"></a>
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License">
 </p>
