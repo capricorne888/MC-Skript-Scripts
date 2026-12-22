@@ -15,6 +15,7 @@ All scripts in this repository have been tested and confirmed to work correctly 
 - **PaperMC**: Paper 1.21.4-221-main@c467df9 (2025-03-24T00:18:41Z)
 - **Minecraft Version**: 1.21.4
 - **Skript Version**: 2.10.2
+
 The newer scripts:
 - **PaperMC**: Paper 26.2-129 (2026-09-23T00:18:41Z)
 - **Minecraft Version**: 26.2
